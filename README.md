@@ -1,0 +1,2 @@
+# Trading-journel-
+Journalist 
